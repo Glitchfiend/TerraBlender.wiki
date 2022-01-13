@@ -4,4 +4,4 @@
 
 **TerraBlender** is a library mod for adding biomes in a simple and compatible manner with Minecraft's new biome/terrain system.
 
-To get started with development using TerraBlender, check the [[getting started|getting-started]] page.
+To get started with development using TerraBlender, check the [[Getting started|getting-started]] page.
