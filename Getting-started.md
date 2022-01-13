@@ -3,7 +3,7 @@
 
 Regions are selected randomly during world generation according to their ``weight``. Mods that weight their regions highly will have them occur more frequently than those with a low weight.
 
-## Setting up
+## Gradle setup
 To configure your ``build.gradle`` to use **TerraBlender** you should:
 
 1. Ensure you have the Forge Maven in your `buildscript -> repositories` block:
@@ -55,6 +55,29 @@ apply plugin: 'org.spongepowered.mixin'
 ```
 
 After doing this, you may need to re-run ``gradlew idea`` and regenerate your run configurations.
+
+## Fabric setup
+On Fabric, it is advised that you perform all TerraBlender-related actions inside a class which implements the ``TerraBlenderApi`` entrypoint and overrides ``onTerraBlenderInitialized`` as follows:
+
+```Java
+public class TestMod implements TerraBlenderApi
+{
+    @Override
+    public void onTerraBlenderInitialized() 
+    {
+        // Your code here.
+    }
+}
+```
+You will also need to modify the ``entrypoints`` section of your ``fabric.mod.json`` to include your ``terrablender`` entry point. For example:
+
+```json
+    "entrypoints": {
+      "terrablender": [
+        "test.TestMod"
+      ]
+    },
+```
 
 ## API introduction
 The TerraBlender api is centered on the use of a ``BiomeProvider``. This is a class which consolidates most of the things modders seek to change when creating their own biomes. In most circumstances a given mod will only require a single biome provider. A basic example of a ``BiomeProvider`` is as follows:
