@@ -71,5 +71,5 @@ There are many approaches to adding biomes in ``addOverworldBiomes``. The method
 
 Vanilla's complete approach to overworld biomes can be found in ``OverworldBiomeBuilder``. Mods may choose to replicate this, replacing certain biomes for their own. Alternatively, mods may use ``this.addBiomeSimilar(mapper, similarVanillaBiome, biome)`` within their overridden ``addOverworldBiomes``. This allows adding biomes that generate under the same circumstances as a given vanilla biome. For example, ``this.addBiomeSimilar(mapper, Biomes.PLAINS, MyModBiomes.SOME_BIOME)`` would allow ``SOME_BIOME`` to generate in the same locations as Vanilla's plains biome.
 
-It's important to appreciate that biomes are normally designed to generate within specific climates. Knowing this, you may wish to fill up your region with Vanilla biomes in the climates that are unused. For example, if your mod only adds desert biomes, you may wish to add snowy biomes from Vanilla to your region.
+It's important to appreciate that biomes are normally designed to generate within specific climates. Knowing this, you may wish to fill up your region with Vanilla biomes in the climates that your mod doesn't use. For example, if your mod only adds desert biomes, you may wish to add snowy biomes from Vanilla to your region.
 
