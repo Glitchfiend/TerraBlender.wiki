@@ -1,6 +1,39 @@
 ## Concepts
 **TerraBlender** provides compatibility between biome mods by assigning each mod its own region in which they can define the biomes they wish to generate. On a technical level, this is achieved by introducing a new climate parameter called ``uniqueness``. Each mod has its own ``uniqueness`` value, which will allow it to generate biomes in its own region without interfering with other mods.
 
+## Setting up
+To configure your ``build.gradle`` to use **TerraBlender** you should:
+
+1. Ensure you have the Forge Maven in your `buildscript -> repositories` block:
+
+```groovy
+buildscript {
+    repositories {
+        maven { url = 'https://maven.minecraftforge.net/' }
+    }
+    dependencies {
+        ...
+    }
+}
+```
+
+2. Add **TerraBlender** to your dependencies block, ensuring you replace ``x.x.x`` with your **Minecraft version** and ``y.y.y.y`` with your mod version as appropriate:
+
+**Forge**
+```groovy
+dependencies {
+    implementation fg.deobf('com.github.glitchfiend:TerraBlender-forge:x.x.x-y.y.y.y')
+}
+```
+
+**Fabric**
+```groovy
+dependencies {
+    modImplementation 'com.github.glitchfiend:TerraBlender-fabric:x.x.x-y.y.y.y'
+}
+```
+
+
 ## API introduction
 The TerraBlender api is centered on the use of a ``BiomeProvider``. This is a class which consolidate most of the things modders seek to change when creating their own biomes. In most circumstances a given mod will only require a single biome provider. A basic example of a ``BiomeProvider`` is as follows:
 
