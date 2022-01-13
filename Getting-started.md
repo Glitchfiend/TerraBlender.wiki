@@ -37,7 +37,7 @@ dependencies {
 
 
 ## API introduction
-The TerraBlender api is centered on the use of a ``BiomeProvider``. This is a class which consolidate most of the things modders seek to change when creating their own biomes. In most circumstances a given mod will only require a single biome provider. A basic example of a ``BiomeProvider`` is as follows:
+The TerraBlender api is centered on the use of a ``BiomeProvider``. This is a class which consolidates most of the things modders seek to change when creating their own biomes. In most circumstances a given mod will only require a single biome provider. A basic example of a ``BiomeProvider`` is as follows:
 
 ```Java
 public class TestBiomeProvider extends BiomeProvider
