@@ -35,7 +35,7 @@ dependencies {
 }
 ```
 
-3. If using **Forge**, you may potentially need to include Mixins in your ``build.gradle`` for them to function correctly in your dev environment. This can be done  by adjusting your ``buildscript`` block to include the following:
+3. If using **Forge**, you may potentially need to include Mixins in your ``build.gradle`` for them to function correctly in your dev environment. This can be done  by adjusting your ``buildscript`` block and ``apply plugin:`` section to include the following:
 
 ```groovy
 buildscript {
@@ -54,6 +54,7 @@ buildscript {
 apply plugin: 'org.spongepowered.mixin'
 ```
 
+After doing this, you may need to re-run ``gradlew idea`` and regenerate your run configurations.
 
 ## API introduction
 The TerraBlender api is centered on the use of a ``BiomeProvider``. This is a class which consolidates most of the things modders seek to change when creating their own biomes. In most circumstances a given mod will only require a single biome provider. A basic example of a ``BiomeProvider`` is as follows:
