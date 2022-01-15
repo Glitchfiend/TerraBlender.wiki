@@ -56,6 +56,13 @@ apply plugin: 'org.spongepowered.mixin'
 
 After doing this, you may need to re-run ``gradlew idea`` and regenerate your run configurations.
 
+An alternative approach to doing the same thing is to add the following to your run configurations:
+
+```groovy
+property 'mixin.env.remapRefMap', 'true'
+property 'mixin.env.refMapRemappingFile',"${buildDir}/createSrgToMcp/output.srg"
+```
+
 ## Fabric setup
 On Fabric, it is advised that you perform all TerraBlender-related actions inside a class which implements the ``TerraBlenderApi`` entrypoint and overrides ``onTerraBlenderInitialized`` as follows:
 
