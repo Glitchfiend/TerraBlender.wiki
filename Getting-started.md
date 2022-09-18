@@ -19,7 +19,7 @@ buildscript {
 }
 ```
 
-2. Add **TerraBlender** to your dependencies block, ensuring you replace ``x.x.x`` with your **Minecraft version** and ``y.y.y.y`` with your mod version as appropriate:
+2. Add **TerraBlender** to your dependencies block, ensuring you replace ``x.x.x`` with your **Minecraft version** and ``y.y.y.y`` with your TerraBlender version as appropriate:
 
 **Forge**
 ```groovy
