@@ -1,5 +1,5 @@
 ## Concepts
-**TerraBlender** provides compatibility between biome mods by assigning each mod its own region in which they can define the biomes they wish to generate. On a technical level, this is achieved by introducing a new climate parameter called ``uniqueness``. Each mod has its own ``uniqueness`` value, which will allow it to generate biomes in its own region without interfering with other mods.
+**TerraBlender** provides compatibility between biome mods by assigning each mod its own region in which they can define the biomes they wish to generate.
 
 Regions are selected randomly during world generation according to their ``weight``. Mods that weight their regions highly will have them occur more frequently than those with a low weight.
 
