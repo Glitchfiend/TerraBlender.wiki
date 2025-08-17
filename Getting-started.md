@@ -28,6 +28,13 @@ dependencies {
 }
 ```
 
+**NeoForge**
+```groovy
+dependencies {
+    implementation 'com.github.glitchfiend:TerraBlender-neoforge:x.x.x-y.y.y.y'
+}
+```
+
 **Fabric**
 ```groovy
 dependencies {
